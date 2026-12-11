@@ -26,4 +26,5 @@ python -m pytest -q
 2. A rule's reply is either a random choice from a list or a function (for dynamic answers like time, math, names).
 3. Conversation state (the user's name) is stored in the bot object, which shows basic conversation flow.
 
+## Practical
 <img width="1397" height="435" alt="image" src="https://github.com/user-attachments/assets/0a7f8aa0-c130-4368-b2e6-9e7367151349" />
