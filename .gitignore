@@ -1,0 +1,6 @@
+__pycache__/
+*.pt
+*.onnx
+models/
+face_db.npz
+data/Flickr8k/

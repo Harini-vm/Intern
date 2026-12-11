@@ -1,0 +1,8 @@
+numpy
+pandas
+scikit-learn
+opencv-python>=4.8
+pillow
+torch>=2.0
+torchvision>=0.15
+pytest

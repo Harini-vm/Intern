@@ -1,0 +1,36 @@
+movie_id,title,genres,keywords
+1,The Shawshank Redemption,Drama|Crime,prison friendship hope escape
+2,The Godfather,Crime|Drama,mafia family power crime-boss
+3,The Dark Knight,Action|Crime|Thriller,superhero batman joker vigilante
+4,Inception,Action|Sci-Fi|Thriller,dreams heist mind-bending subconscious
+5,Interstellar,Sci-Fi|Drama|Adventure,space wormhole time father-daughter
+6,The Matrix,Action|Sci-Fi,simulation hacker reality artificial-intelligence
+7,Toy Story,Animation|Comedy|Family,toys friendship adventure pixar
+8,Finding Nemo,Animation|Family|Adventure,ocean fish father-son pixar
+9,The Lion King,Animation|Family|Drama,lion kingdom father-son disney
+10,Frozen,Animation|Family|Musical,sisters ice magic disney
+11,Titanic,Romance|Drama,ship love tragedy disaster
+12,The Notebook,Romance|Drama,love memory letters
+13,La La Land,Romance|Musical|Drama,jazz hollywood dreams love
+14,Pride and Prejudice,Romance|Drama,marriage classic england love
+15,The Conjuring,Horror|Thriller,haunting demon paranormal investigators
+16,Get Out,Horror|Thriller|Mystery,racism hypnosis suspense
+17,A Quiet Place,Horror|Sci-Fi|Thriller,monsters silence family survival
+18,It,Horror|Thriller,clown childhood fear
+19,The Avengers,Action|Adventure|Sci-Fi,superhero marvel team aliens
+20,Iron Man,Action|Adventure|Sci-Fi,superhero marvel technology billionaire
+21,Spider-Man: Into the Spider-Verse,Animation|Action|Adventure,superhero multiverse marvel teenager
+22,Avengers: Endgame,Action|Adventure|Sci-Fi,superhero marvel time-travel team
+23,The Hangover,Comedy,bachelor-party las-vegas friends
+24,Superbad,Comedy,teenager friendship party
+25,3 Idiots,Comedy|Drama,college friendship education india
+26,Dangal,Drama|Sport,wrestling father-daughter india biography
+27,Forrest Gump,Drama|Romance,life history love running
+28,Gravity,Sci-Fi|Thriller,space astronaut survival
+29,The Martian,Sci-Fi|Adventure|Drama,mars astronaut survival science
+30,Coco,Animation|Family|Musical,music family afterlife mexico pixar
+31,Parasite,Thriller|Drama,class family con social-satire
+32,Knives Out,Mystery|Comedy|Crime,detective murder family whodunit
+33,Sherlock Holmes,Mystery|Action|Crime,detective london puzzle
+34,Gone Girl,Mystery|Thriller|Drama,marriage disappearance media
+35,Jurassic Park,Adventure|Sci-Fi,dinosaurs island theme-park science
